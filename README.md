@@ -83,7 +83,14 @@ La carpeta `git/` reunirá las seis capturas de commits solicitadas. La carpeta 
 
 ## 📊 Resultados y Conclusiones
 
-La estructura inicial del proyecto está creada. Los resultados, las conclusiones y la validación de Jenkins se incorporarán al ejecutar las fases restantes.
+El ETL procesó 100 000 filas, eliminó 500 duplicados y dejó 99 500 registros. El notebook de reportes leyó los 99 500 documentos desde MongoDB.
+
+- Cardiología registró 19 887 pacientes y fue el servicio con mayor frecuencia, seguido de Odontología con 19 837.
+- La distribución por sexo fue casi uniforme: 49 756 registros masculinos y 49 744 femeninos.
+- El histograma se calculó con 98 587 edades válidas. Quedaron 913 registros sin edad.
+- Lince tuvo el mayor monto promedio entre los distritos identificados, con S/ 276.44.
+
+Estos resultados describen los datos simulados del laboratorio. La validación de Jenkins está pendiente.
 
 ## 👤 Autor
 
