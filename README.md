@@ -92,6 +92,13 @@ El ETL procesó 100 000 filas, eliminó 500 duplicados y dejó 99 500 registros.
 
 Estos resultados describen los datos simulados del laboratorio. La validación de Jenkins está pendiente.
 
+### Reportes disponibles
+
+- [Pacientes atendidos por servicio](reports/pacientes_atendidos_por_servicio.png)
+- [Distribución por sexo](reports/distribución_por_sexo.png)
+- [Distribución de edades](reports/distribución_de_edades.png)
+- [Monto promedio por distrito](reports/promedio_de_montos_por_distrito.png)
+
 ## 👤 Autor
 
 Kenlly Alberth Robles Morales
